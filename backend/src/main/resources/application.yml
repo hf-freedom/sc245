@@ -1,0 +1,12 @@
+server:
+  port: 8005
+  servlet:
+    context-path: /api
+
+spring:
+  application:
+    name: harvest-system
+
+logging:
+  level:
+    com.agriculture: DEBUG
